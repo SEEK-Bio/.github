@@ -1,4 +1,4 @@
-<h1 align="center">SeekBio</h1>
+<h1 align="center">SEEK-Bio</h1>
 
 <p align="center">
   <b>Open-source research on AI agents for the life sciences.</b><br>
