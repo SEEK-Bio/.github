@@ -15,7 +15,7 @@
 
 ## 👋 Who we are
 
-SeekBio is an open-source organization working where **AI agents meet life science**. Frontier agents can now write code, run tools, and iterate for hours. We want to know what they can actually do on *real* biological research, and help the community build agents that do it better.
+SEEK-Bio is an open-source organization working where **AI agents meet life science**. Frontier agents can now write code, run tools, and iterate for hours. We want to know what they can actually do on *real* biological research, and help the community build agents that do it better.
 
 Everything we make is open. That includes benchmarks, evaluation tooling, task specifications and results, so other people can reproduce, check and build on our work.
 
